@@ -1,0 +1,34 @@
+[
+  {
+    "name": "hero-3d.png",
+    "ok": true,
+    "quelle": "fal",
+    "kosten": 0.05,
+    "pfad": "C:/Users/Tristan/Desktop/2026-06-30_course-website-stripe/assets/hero-3d.png",
+    "hinweis": "Bild ueber Fal.ai erzeugt."
+  },
+  {
+    "name": "course-starter-3d.png",
+    "ok": true,
+    "quelle": "fal",
+    "kosten": 0.05,
+    "pfad": "C:/Users/Tristan/Desktop/2026-06-30_course-website-stripe/assets/course-starter-3d.png",
+    "hinweis": "Bild ueber Fal.ai erzeugt."
+  },
+  {
+    "name": "course-builder-3d.png",
+    "ok": true,
+    "quelle": "fal",
+    "kosten": 0.05,
+    "pfad": "C:/Users/Tristan/Desktop/2026-06-30_course-website-stripe/assets/course-builder-3d.png",
+    "hinweis": "Bild ueber Fal.ai erzeugt."
+  },
+  {
+    "name": "course-intensive-3d.png",
+    "ok": true,
+    "quelle": "fal",
+    "kosten": 0.05,
+    "pfad": "C:/Users/Tristan/Desktop/2026-06-30_course-website-stripe/assets/course-intensive-3d.png",
+    "hinweis": "Bild ueber Fal.ai erzeugt."
+  }
+]

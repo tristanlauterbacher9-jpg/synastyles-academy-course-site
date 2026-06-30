@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "mode": "live",
+  "courses": [
+    {
+      "slug": "ai-business-starter",
+      "name": "AI Business Starter Course",
+      "price": 4900,
+      "description": "Build your first AI-powered offer, landing page, and launch funnel with a clear step-by-step system.",
+      "ok": true,
+      "product_id": "prod_UncOKVSGbpOB35",
+      "price_id": "price_1To19y48MRa2tbyINWXA5LnW",
+      "payment_link_id": "plink_1To19y48MRa2tbyIAgbSUNqL",
+      "url": "https://buy.stripe.com/eVqfZa7Uzdww6zWbzZdAk02",
+      "active": true
+    },
+    {
+      "slug": "ai-automation-builder",
+      "name": "AI Automation Builder Course",
+      "price": 14900,
+      "description": "Create automations for product creation, selling, content workflows, and repeatable business systems.",
+      "ok": true,
+      "product_id": "prod_UncO5PHpVybb0T",
+      "price_id": "price_1To19y48MRa2tbyIbxitR1GJ",
+      "payment_link_id": "plink_1To19z48MRa2tbyIEzEqJWt9",
+      "url": "https://buy.stripe.com/6oU3cob6Lboo0by7jJdAk03",
+      "active": true
+    },
+    {
+      "slug": "ai-agent-intensive",
+      "name": "AI Agent Business Intensive",
+      "price": 39900,
+      "description": "Premium implementation track for building a complete AI-agent sales system with launch assets and workflows.",
+      "ok": true,
+      "product_id": "prod_UncOV2vzHev3D7",
+      "price_id": "price_1To19z48MRa2tbyIvW8C5asj",
+      "payment_link_id": "plink_1To1A048MRa2tbyIb7phEtGV",
+      "url": "https://buy.stripe.com/cNieV67Uz0JK6zWeMbdAk04",
+      "active": true
+    }
+  ]
+}
