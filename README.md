@@ -36,3 +36,10 @@ Alle Buttons zeigen direkt auf aktive Stripe Payment Links.
 - Datenschutz
 - Widerruf/AGB für digitale Bildungsprodukte
 - automatische Kursauslieferung nach Stripe-Zahlung (E-Mail, Memberbereich, Download oder Zapier/Make/Webhook)
+
+
+## Live Preview
+
+https://tristanlauterbacher9-jpg.github.io/synastyles-academy-course-site/
+
+**Wichtig:** Impressum/Datenschutz/AGB sind aktuell Platzhalter und müssen vor Werbung mit echten Anbieterangaben finalisiert werden.
