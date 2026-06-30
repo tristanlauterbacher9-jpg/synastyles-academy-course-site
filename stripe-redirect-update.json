@@ -1,0 +1,27 @@
+{
+  "ok": true,
+  "site_url": "https://tristanlauterbacher9-jpg.github.io/synastyles-academy-course-site/",
+  "results": [
+    {
+      "slug": "ai-business-starter",
+      "ok": true,
+      "payment_link_id": "plink_1To19y48MRa2tbyIAgbSUNqL",
+      "success_url": "https://tristanlauterbacher9-jpg.github.io/synastyles-academy-course-site/success.html?course=ai-business-starter&session_id={CHECKOUT_SESSION_ID}",
+      "active": true
+    },
+    {
+      "slug": "ai-automation-builder",
+      "ok": true,
+      "payment_link_id": "plink_1To19z48MRa2tbyIEzEqJWt9",
+      "success_url": "https://tristanlauterbacher9-jpg.github.io/synastyles-academy-course-site/success.html?course=ai-automation-builder&session_id={CHECKOUT_SESSION_ID}",
+      "active": true
+    },
+    {
+      "slug": "ai-agent-intensive",
+      "ok": true,
+      "payment_link_id": "plink_1To1A048MRa2tbyIb7phEtGV",
+      "success_url": "https://tristanlauterbacher9-jpg.github.io/synastyles-academy-course-site/success.html?course=ai-agent-intensive&session_id={CHECKOUT_SESSION_ID}",
+      "active": true
+    }
+  ]
+}

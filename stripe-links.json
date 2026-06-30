@@ -12,7 +12,9 @@
       "price_id": "price_1To19y48MRa2tbyINWXA5LnW",
       "payment_link_id": "plink_1To19y48MRa2tbyIAgbSUNqL",
       "url": "https://buy.stripe.com/eVqfZa7Uzdww6zWbzZdAk02",
-      "active": true
+      "active": true,
+      "success_url": "https://tristanlauterbacher9-jpg.github.io/synastyles-academy-course-site/success.html?course=ai-business-starter&session_id={CHECKOUT_SESSION_ID}",
+      "after_completion": "redirect"
     },
     {
       "slug": "ai-automation-builder",
@@ -24,7 +26,9 @@
       "price_id": "price_1To19y48MRa2tbyIbxitR1GJ",
       "payment_link_id": "plink_1To19z48MRa2tbyIEzEqJWt9",
       "url": "https://buy.stripe.com/6oU3cob6Lboo0by7jJdAk03",
-      "active": true
+      "active": true,
+      "success_url": "https://tristanlauterbacher9-jpg.github.io/synastyles-academy-course-site/success.html?course=ai-automation-builder&session_id={CHECKOUT_SESSION_ID}",
+      "after_completion": "redirect"
     },
     {
       "slug": "ai-agent-intensive",
@@ -36,7 +40,9 @@
       "price_id": "price_1To19z48MRa2tbyIvW8C5asj",
       "payment_link_id": "plink_1To1A048MRa2tbyIb7phEtGV",
       "url": "https://buy.stripe.com/cNieV67Uz0JK6zWeMbdAk04",
-      "active": true
+      "active": true,
+      "success_url": "https://tristanlauterbacher9-jpg.github.io/synastyles-academy-course-site/success.html?course=ai-agent-intensive&session_id={CHECKOUT_SESSION_ID}",
+      "after_completion": "redirect"
     }
   ]
 }

@@ -99,3 +99,22 @@ function drawConstellation() {
 resizeCanvas();
 window.addEventListener('resize', resizeCanvas);
 if (!prefersReduced) drawConstellation();
+
+const checkoutDetails = document.getElementById('checkoutDetails');
+if (checkoutDetails) {
+  const params = new URLSearchParams(window.location.search);
+  const course = params.get('course');
+  const session = params.get('session_id');
+  if (course || session) {
+    const courseLabels = {
+      'ai-business-starter': 'AI Business Starter Course',
+      'ai-automation-builder': 'AI Automation Builder Course',
+      'ai-agent-intensive': 'AI Agent Business Intensive'
+    };
+    const lines = [];
+    if (course) lines.push(`<strong>Kurs:</strong> ${courseLabels[course] || course}`);
+    if (session) lines.push(`<strong>Stripe Checkout-ID:</strong> ${session.slice(0, 24)}${session.length > 24 ? '…' : ''}`);
+    checkoutDetails.innerHTML = lines.join('<br>');
+    checkoutDetails.hidden = false;
+  }
+}

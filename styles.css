@@ -223,6 +223,7 @@ details p { margin: 0; padding: 0 24px 22px; color: var(--muted); line-height: 1
 .subpage-card h2:first-child { margin-top: 0; }
 .subpage-card p, .subpage-card li { color: #c7cad6; line-height: 1.65; font-size: 17px; }
 .legal-list { margin: 18px 0 0; padding-left: 20px; }
+.checkout-details { margin: 18px 0; padding: 14px 16px; border-radius: 16px; border: 1px solid rgba(255,214,134,.24); background: rgba(255,214,134,.08); color: #f8e4bd; line-height: 1.55; }
 .success-card { border-color: rgba(255,214,134,.22); }
 @media (max-width: 720px) {
   .nav-links.always-visible { display: none; }

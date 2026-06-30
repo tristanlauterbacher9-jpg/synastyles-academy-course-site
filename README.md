@@ -28,7 +28,9 @@ Dann öffnen:
 - AI Automation Builder Course — 149 EUR
 - AI Agent Business Intensive — 399 EUR
 
-Alle Buttons zeigen direkt auf aktive Stripe Payment Links.
+Alle Buttons zeigen direkt auf aktive Stripe Payment Links. Die Payment Links sind so konfiguriert, dass Käufer nach erfolgreicher Zahlung auf die Live-Erfolgsseite zurückgeführt werden:
+
+`https://tristanlauterbacher9-jpg.github.io/synastyles-academy-course-site/success.html`
 
 ## Vor Live-Deployment noch ergänzen
 
